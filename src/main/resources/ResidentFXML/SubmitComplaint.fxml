@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Resident.SubmitController">
+   <children>
+      <AnchorPane prefHeight="744.0" prefWidth="941.0">
+         <children>
+            <Label layoutX="122.0" layoutY="76.0" prefHeight="17.0" prefWidth="85.0" text="Resident Name" />
+            <Label layoutX="122.0" layoutY="113.0" prefHeight="17.0" prefWidth="85.0" text="Apartment No" />
+            <Label layoutX="122.0" layoutY="154.0" prefHeight="17.0" prefWidth="94.0" text="Complaint Topic" />
+            <Label layoutX="122.0" layoutY="196.0" prefHeight="17.0" prefWidth="75.0" text="Entry Time" />
+            <TextField fx:id="complaintResidentNameTF" layoutX="256.0" layoutY="72.0" prefHeight="25.0" prefWidth="190.0" promptText="Samira/etc" />
+            <TextField fx:id="complaintApartmentNoTF" layoutX="256.0" layoutY="109.0" prefHeight="25.0" prefWidth="190.0" promptText="10/7/etc" />
+            <TextField fx:id="complaintTopicTF" layoutX="256.0" layoutY="150.0" prefHeight="25.0" prefWidth="190.0" promptText="About Staff/Management/etc" />
+            <TextField fx:id="complaintEntryTimeTF" layoutX="256.0" layoutY="192.0" prefHeight="25.0" prefWidth="190.0" promptText="9:00/7:00/etc" />
+            <Button layoutX="256.0" layoutY="237.0" mnemonicParsing="false" onAction="#addComplaintOnClick" prefHeight="33.0" prefWidth="190.0" text="Add Complaint" />
+            <TableView fx:id="complaintDetailTV" layoutX="108.0" layoutY="295.0" prefHeight="341.0" prefWidth="739.0">
+               <columns>
+                  <TableColumn fx:id="complaintResidentNameCol" prefWidth="196.0" text="Resident Name" />
+                  <TableColumn fx:id="complaintApartmentNoCol" prefWidth="205.0" text="Apartment No" />
+                  <TableColumn fx:id="complaintTopicCol" prefWidth="217.0" text="Topic" />
+                  <TableColumn fx:id="complaintEntryTimeCol" prefWidth="120.0" text="Time" />
+               </columns>
+            </TableView>
+            <Button layoutX="859.0" layoutY="694.0" mnemonicParsing="false" onAction="#retunOnClick" text="Return" />
+            <Button layoutX="109.0" layoutY="649.0" mnemonicParsing="false" onAction="#showComplaintDetailsOnClick" prefHeight="25.0" prefWidth="739.0" text="Show Complaint Details" />
+            <Label fx:id="complaintOutputlabel" alignment="CENTER" layoutX="495.0" layoutY="68.0" prefHeight="199.0" prefWidth="352.0">
+               <font>
+                  <Font size="14.0" />
+               </font></Label>
+            <Button layoutX="28.0" layoutY="697.0" mnemonicParsing="false" onAction="#clearComplaintTVOnClick" text="Clear" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

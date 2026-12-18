@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="744.0" prefWidth="941.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Security.AddVisitorController">
+   <children>
+      <Label layoutX="122.0" layoutY="76.0" prefHeight="17.0" prefWidth="75.0" text="Visitor Name" />
+      <Label layoutX="122.0" layoutY="113.0" prefHeight="17.0" prefWidth="85.0" text="Visitor Number" />
+      <Label layoutX="122.0" layoutY="154.0" prefHeight="17.0" prefWidth="85.0" text="Visitor address" />
+      <Label layoutX="122.0" layoutY="196.0" prefHeight="17.0" prefWidth="75.0" text="Entry Time" />
+      <TextField fx:id="visitorNameTF" layoutX="256.0" layoutY="72.0" prefHeight="25.0" prefWidth="190.0" promptText="etc" />
+      <TextField fx:id="visitorNumberTF" layoutX="256.0" layoutY="109.0" prefHeight="25.0" prefWidth="190.0" promptText="01/010/etc" />
+      <TextField fx:id="visitorAddressTF" layoutX="256.0" layoutY="150.0" prefHeight="25.0" prefWidth="190.0" promptText="Banani/Jigatola/etc" />
+      <TextField fx:id="timeTF" layoutX="256.0" layoutY="192.0" prefHeight="25.0" prefWidth="190.0" promptText="9:00/10:00/etc" />
+      <Button layoutX="256.0" layoutY="237.0" mnemonicParsing="false" onAction="#addVisitorOnClick" prefHeight="33.0" prefWidth="190.0" text="Add Visitor" />
+      <TableView fx:id="visitorDetailTV" layoutX="108.0" layoutY="295.0" prefHeight="341.0" prefWidth="739.0">
+        <columns>
+          <TableColumn fx:id="nameCol" prefWidth="196.0" text="Name" />
+          <TableColumn fx:id="numberCol" prefWidth="205.0" text="Number" />
+            <TableColumn fx:id="addressCol" prefWidth="217.0" text="Address" />
+            <TableColumn fx:id="timeCol" prefWidth="120.0" text="Time" />
+        </columns>
+      </TableView>
+      <Button layoutX="859.0" layoutY="694.0" mnemonicParsing="false" onAction="#retunOnClick" text="Return" />
+      <Button layoutX="109.0" layoutY="649.0" mnemonicParsing="false" onAction="#showDetailsOnClick" prefHeight="25.0" prefWidth="739.0" text="Show Entry Details" />
+      <Label fx:id="visitorOutputlabel" alignment="CENTER" layoutX="495.0" layoutY="68.0" prefHeight="199.0" prefWidth="352.0">
+         <font>
+            <Font size="14.0" />
+         </font></Label>
+      <Button layoutX="28.0" layoutY="694.0" mnemonicParsing="false" onAction="#clearAddVisitorTVOnClick" text="Clear" />
+   </children>
+</AnchorPane>

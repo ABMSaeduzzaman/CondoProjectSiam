@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Security.SendingAlertController">
+   <children>
+      <AnchorPane prefHeight="744.0" prefWidth="941.0">
+         <children>
+            <Label layoutX="122.0" layoutY="113.0" prefHeight="17.0" prefWidth="85.0" text="Resident Name" />
+            <Label layoutX="122.0" layoutY="154.0" prefHeight="17.0" prefWidth="85.0" text="Apartment No" />
+            <TextField fx:id="residentNameTF" layoutX="256.0" layoutY="109.0" prefHeight="25.0" prefWidth="190.0" promptText="etc" />
+            <TextField fx:id="apartmentNoTF" layoutX="256.0" layoutY="150.0" prefHeight="25.0" prefWidth="190.0" promptText="1/13/etc" />
+            <Button layoutX="256.0" layoutY="219.0" mnemonicParsing="false" onAction="#sendAlertOnClick" prefHeight="33.0" prefWidth="190.0" text="Send" />
+            <Button layoutX="859.0" layoutY="694.0" mnemonicParsing="false" onAction="#retunOnClick" text="Return" />
+            <Label fx:id="alertOutputLabel" alignment="CENTER" layoutX="110.0" layoutY="298.0" prefHeight="323.0" prefWidth="733.0">
+               <font>
+                  <Font size="48.0" />
+               </font></Label>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>
